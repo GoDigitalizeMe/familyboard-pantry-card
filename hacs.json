@@ -1,0 +1,6 @@
+{
+  "name": "Familyboard Pantry Card",
+  "filename": "familyboard-pantry-card.js",
+  "render_readme": true,
+  "homeassistant": "2024.4.0"
+}
